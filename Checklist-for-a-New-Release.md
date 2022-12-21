@@ -1,0 +1,9 @@
+It is to note that this checklist is used by the *Ikarus Developers* for a new release of the library. In order to learn more about the usage aspects of Ikarus, refer to the [documentation](https://ikarus-project.github.io/dev/).
+
+For a new release, the following steps are to be carried out:
+* Push the tag with version the name written as v*.*
+* Update the release badge in README.md
+* Ensure CHANGELOG.md is updated correctly with all significant pull request details
+* Update LICENSE.md if new contributors are added
+
+The release notes should contain the sections "**What's Changed?**", "**Full Change Log**," "**Blog Posts Added**," and the "**DOI**". As a reference, the [release notes of v0.3](https://github.com/ikarus-project/ikarus/releases/tag/v0.3) can be used.
