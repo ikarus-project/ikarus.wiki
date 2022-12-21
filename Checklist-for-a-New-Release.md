@@ -2,6 +2,7 @@ It is to note that this checklist is used by the *Ikarus Developers* for a new r
 
 For a new release, the following steps are to be carried out:
 * Push the tag with version the name written as v*.*
+* Check if all release files are created correctly (Docker containers, ikarus-examples,...)
 * Update the release badge in README.md
 * Ensure CHANGELOG.md is updated correctly with all significant pull request details
 * Update LICENSE.md if new contributors are added
