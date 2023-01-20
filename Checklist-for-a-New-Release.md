@@ -10,4 +10,4 @@ For a new release, the following steps are to be carried out:
 * Rebase private repositories to the new release
 * Add badges to doi and software heritage https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/ikarus-project/ikarus
 
-The release notes should contain the sections "**What's Changed?**", "**Full Change Log**," "**Blog Posts Added**," and the "**DOI**". As a reference, the [release notes of v0.3](https://github.com/ikarus-project/ikarus/releases/tag/v0.3) can be used.
+The release notes should contain the sections "**What's Changed?**", "**Full Change Log**," "**Blog Posts Added**". As a reference, the [release notes of v0.3](https://github.com/ikarus-project/ikarus/releases/tag/v0.3) can be used.
