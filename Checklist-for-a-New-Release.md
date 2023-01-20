@@ -1,7 +1,7 @@
 It is to note that this checklist is used by the *Ikarus Developers* for a new release of the library. In order to learn more about the usage aspects of Ikarus, refer to the [documentation](https://ikarus-project.github.io/dev/).
 
 For a new release, the following steps are to be carried out:
-* Push the tag with version the name written as v*.*
+* Push the tag with version the name written as v*.*, create annotated tag!!! git tag -a! https://stackoverflow.com/questions/5002555/can-a-lightweight-tag-be-converted-to-an-annotated-tag
 * Change version in src/CMakeLists.txt and in CMakeLists.txt
 * Check if all release files are created correctly (Docker containers, ikarus-examples,...)
 * Update the release badge in README.md
