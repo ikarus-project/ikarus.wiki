@@ -11,5 +11,6 @@ For a new release, the following steps are to be carried out:
 * Push the tag with version the name written as v*.*, create annotated tag!!! git tag -a! https://stackoverflow.com/questions/5002555/can-a-lightweight-tag-be-converted-to-an-annotated-tag
 * Add badges to doi and software heritage https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/ikarus-project/ikarus
 * Modify the citation details in ikarus/utils/init.hh
+* Check readmes at docker hub
 
 The release notes should contain the sections "**What's Changed?**", "**Full Change Log**," "**Blog Posts Added**". As a reference, the [release notes of v0.3](https://github.com/ikarus-project/ikarus/releases/tag/v0.3) can be used.
