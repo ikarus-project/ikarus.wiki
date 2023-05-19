@@ -12,4 +12,6 @@ For a new release, the following steps are to be carried out:
 - [ ] Add badges to doi and software heritage https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/ikarus-project/ikarus
 - [ ] Check readmes at docker hub
 
+https://www.seanh.cc/2022/05/21/publishing-python-packages-from-github-actions/
+
 The release notes should contain the sections "**What's Changed?**", "**Full Change Log**," "**Blog Posts Added**". As a reference, the [release notes of v0.3](https://github.com/ikarus-project/ikarus/releases/tag/v0.3) can be used.
