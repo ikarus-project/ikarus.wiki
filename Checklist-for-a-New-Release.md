@@ -7,6 +7,7 @@ For a new release, the following steps are to be carried out:
 - [ ] Update the release badge in README.md
 - [ ] Ensure CHANGELOG.md is updated correctly with all significant pull request details
 - [ ] Update LICENSE.md if new contributors are added
+- [ ] Check if Python deps are working
 - [ ] Rebase private repositories to the new release
 - [ ] Push the tag with version the name written as v*.*, create annotated tag!!! git tag -a! https://stackoverflow.com/questions/5002555/can-a-lightweight-tag-be-converted-to-an-annotated-tag
 - [ ] Add badges to doi and software heritage https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/ikarus-project/ikarus
