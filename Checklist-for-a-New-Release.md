@@ -12,6 +12,7 @@ For a new release, the following steps are to be carried out:
 - [ ] Push the tag with version the name written as v*.*, create annotated tag!!! git tag -a! https://stackoverflow.com/questions/5002555/can-a-lightweight-tag-be-converted-to-an-annotated-tag
 - [ ] Add badges to doi and software heritage https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/ikarus-project/ikarus
 - [ ] Check readmes at docker hub
+- [ ] Update `docs/website/doxygen/mainpage.md`
 
 https://www.seanh.cc/2022/05/21/publishing-python-packages-from-github-actions/
 
