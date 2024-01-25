@@ -8,6 +8,7 @@
 - [ ] Update LICENSE.md if new contributors are added
 - [ ] Check if Python deps are working
 - [ ] Rebase private repositories to the new release
+- [ ] `*.zip` files have to be zipped again before uploading it to DaRUS.
 - [ ] Push the tag with version the name written as v*.*, create annotated tag!!! git tag -a! https://stackoverflow.com/questions/5002555/can-a-lightweight-tag-be-converted-to-an-annotated-tag
 - [ ] https://www.seanh.cc/2022/05/21/publishing-python-packages-from-github-actions/
 
