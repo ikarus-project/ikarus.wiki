@@ -10,6 +10,8 @@
 - [ ] Rebase private repositories to the new release
 - [ ] `*.zip` files have to be zipped again before uploading it to DaRUS.
 - [ ] Push the tag with version the name written as v*.*, create annotated tag!!! git tag -a! https://stackoverflow.com/questions/5002555/can-a-lightweight-tag-be-converted-to-an-annotated-tag
+Since the release workflow replaces the tag with a lightweight tag, we have to run ` git tag -a v0.4 -m "Create release v0.4" --force` and push the tag to have a annotated tag, which are needed for software inheritance
+- [ ]  git tag -a v0.4 -m "Create release v0.4" --forc
 - [ ] https://www.seanh.cc/2022/05/21/publishing-python-packages-from-github-actions/
 
 **Updates to be done after receiving a DOI:**
