@@ -21,3 +21,4 @@ Since the release workflow replaces the tag with a lightweight tag, we have to r
 - [ ] Update `docs/website/doxygen/mainpage.md`
 - [ ] Update release notes. It should contain the sections "**What's Changed?**", "**Full Change Log**," "**Blog Posts Added**". As a reference, the [release notes of v0.3](https://github.com/ikarus-project/ikarus/releases/tag/v0.3) can be used.
 - [ ] Update citation details in `ikarus/utils/init.hh`
+- [ ] Update the badges at https://pypi.org/project/pyikarus/
