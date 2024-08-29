@@ -7,4 +7,8 @@ Update all container at once
 ```
 docker images | awk '(NR>1) && ($2!~/none/) {print $1":"$2}' | grep ikarusproject/* | xargs -L1 docker pull
 ```
+After that run
+```
+docker system prune
+```
 
